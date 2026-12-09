@@ -1,6 +1,8 @@
-# Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
+# Ex. No. 08   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
-### DATE: 
+### NAME : **ALDRIN S**
+### REG NO : **212223240005**
+
 ## AIM: 
 ### To prototype the given part model design in 3D Printer.
 
@@ -47,8 +49,12 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+## Rendered Output
+![alt text](<DUSTER v2.png>)
+## Fusion 360 
+![alt text](Fusion360.png)
+## Ultimate Cura
+![alt text](UltimateCura.png)
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
